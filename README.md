@@ -23,6 +23,26 @@ A fully operational quotation system where store staff chat with an AI agent to 
 
 ---
 
+## Results
+
+Deployed in production for a furniture retail group (North Portugal — client anonymised):
+
+| Metric | Before | After |
+|--------|--------|-------|
+| Quotation channel | Microsoft Teams (manual) | Dedicated web backoffice |
+| Routing | Manual — person selects agent | Automatic via `#OR` prefix |
+| Product lines covered | Handled case by case | 7 agents, always available |
+| Response to staff | Minutes to hours | < 30 seconds |
+| Access control | None | Per-store login |
+| Audit trail | None | Full session log in Supabase |
+
+- **7 AI agents** in production, one per product category
+- **Zero manual routing** — single webhook dispatches to the right agent automatically
+- **Multiple stores** — each with isolated access; staff only see their own store data
+- **All interactions logged** — full audit trail for every quotation session
+
+---
+
 ## Architecture
 
 ```
@@ -140,6 +160,10 @@ Push to GitHub — Railway auto-deploys via the Dockerfile.
 
 ---
 
-## Built by
+## License
 
-**Wise Pirates** — AI & Automation Studio
+MIT — free to use, adapt, and build on.
+
+---
+
+*Built by [Robson Advincula](https://linkedin.com/in/robsonadvincula) — AI & Automation Consultant*
